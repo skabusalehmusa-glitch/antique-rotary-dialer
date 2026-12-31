@@ -4,8 +4,8 @@
     <application
         android:allowBackup="true"
         android:label="Rotary dail"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:supportsRtl="true">
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -19,4 +19,5 @@
         </activity>
 
     </application>
+
 </manifest>
